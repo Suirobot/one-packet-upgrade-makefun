@@ -14,11 +14,15 @@ const OUT = "/output/entry.txt";
 // The sentence, beat by beat: the upgrade first — toast the dry
 // noodle cake in a dry pan before it ever meets water, the trick
 // Spanish cooks use on fideos — then what it does to the bowl
-// (amber broth, springy strands), then the verdict a food writer
-// would land on: it tastes slow-cooked, not instant.
+// (amber broth, strands that keep their spring), then the verdict
+// a food writer would land on: it tastes slow-cooked, not
+// instant. Revision 2 tightened every beat to fit the 180 cap
+// without losing a sense: "hazelnut-scented" carries the aroma
+// in one word, and the broth beat drops its article so the three
+// payoffs land in parallel.
 const PARTS = [
-  "Toast the dry noodle cake in a dry pan until nut-brown and smelling of warm hazelnuts, then boil it:",
-  "the broth turns amber, the strands stay springy,",
+  "Toast the dry noodle cake in a dry pan till nut-brown and hazelnut-scented, then boil:",
+  "broth turns amber, strands keep their spring,",
   "and the bowl tastes slow-cooked, not instant.",
 ];
 const LINE = PARTS.join(" ");
